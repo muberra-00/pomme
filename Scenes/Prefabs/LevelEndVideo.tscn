@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cfk87fxns6fdr"]
+
+[ext_resource type="Script" uid="uid://dvgaas25takiw" path="res://Scripts/LevelEndVideo.gd" id="1_ccmsc"]
+[ext_resource type="VideoStream" uid="uid://b0vl6mjynp75q" path="res://Assets/Videos/Level_Transition.ogv" id="2_ilg2x"]
+
+[node name="LevelEndVideo" type="CanvasLayer" unique_id=521077367]
+script = ExtResource("1_ccmsc")
+
+[node name="Control" type="Control" parent="." unique_id=960213207]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Control" unique_id=704457863]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("2_ilg2x")

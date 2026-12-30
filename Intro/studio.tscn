@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://y61v3e5u4b72"]
+
+[ext_resource type="Script" uid="uid://dc0x47okrssjg" path="res://Intro/outro.gd" id="1_3vhj4"]
+[ext_resource type="Texture2D" uid="uid://bn8qeir5w75dc" path="res://Assets/Splash/studio.png" id="2_m0v8e"]
+
+[node name="Outro" type="Control" unique_id=596122951]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3vhj4")
+kareler = Array[Texture2D]([ExtResource("2_m0v8e")])
+sureler = Array[float]([2.5])
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=632012922]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6901961, 0.8235294, 0.89411765, 1)
+
+[node name="Kare" type="TextureRect" parent="." unique_id=1686112701]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5

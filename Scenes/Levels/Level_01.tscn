@@ -1,0 +1,302 @@
+[gd_scene format=4 uid="uid://cjanwm3sy2x37"]
+
+[ext_resource type="Texture2D" uid="uid://bmj46gr7atubj" path="res://background/deneme.png" id="1_5vjlm"]
+[ext_resource type="PackedScene" uid="uid://cyti38f0lagf2" path="res://Scenes/Prefabs/LevelFinishDoor.tscn" id="1_oqkjg"]
+[ext_resource type="PackedScene" uid="uid://bjb3dx2x4bocm" path="res://Scenes/Levels/Level_02.tscn" id="2_0ac5u"]
+[ext_resource type="PackedScene" uid="uid://w7m6tehvvy3g" path="res://Scenes/Prefabs/player.tscn" id="2_pay8t"]
+[ext_resource type="PackedScene" uid="uid://bfmh3fm2de78o" path="res://Scenes/Prefabs/Coin.tscn" id="3_rrh80"]
+[ext_resource type="Texture2D" uid="uid://jaegp53ccc7w" path="res://Assets/Spritesheet/platformPack_tilesheet.png" id="5_wqbaa"]
+[ext_resource type="Script" uid="uid://domyi75bwl5ad" path="res://Scripts/GameUI.gd" id="6_66mfc"]
+[ext_resource type="FontFile" uid="uid://d045lqfk2pin" path="res://Assets/Nunito-Bold.ttf" id="8_5pmb1"]
+[ext_resource type="Texture2D" uid="uid://t8pu27al658c" path="res://Assets/elma.png" id="8_gw1is"]
+[ext_resource type="Texture2D" uid="uid://mqnv53yw6y40" path="res://background/background.png" id="9_3cagf"]
+[ext_resource type="FontFile" uid="uid://ck3ujoctt7h7" path="res://Assets/Fonts/Nunito-Bold.ttf" id="9_xpj05"]
+[ext_resource type="Script" uid="uid://lopdgf7dxk6s" path="res://Scenes/Levels/moving_platform.gd" id="11_1bssr"]
+[ext_resource type="VideoStream" uid="uid://b0vl6mjynp75q" path="res://Assets/Videos/Level_Transition.ogv" id="11_aksfc"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gs0qk"]
+texture = ExtResource("5_wqbaa")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 0, -32, 0)
+4:0/0 = 0
+4:1/0 = 0
+5:0/0 = 0
+5:1/0 = 0
+2:5/0 = 0
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:1/0 = 0
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:2/0 = 0
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:3/0 = 0
+6:4/0 = 0
+8:3/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_ywwrl"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_gs0qk")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rndpx"]
+texture = ExtResource("5_wqbaa")
+texture_region_size = Vector2i(64, 64)
+0:5/0 = 0
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 0, 16, 0, 32, 32, -32, 32)
+1:5/0 = 0
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+8:4/0 = 0
+8:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_2fcbi"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_rndpx")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_keugt"]
+size = Vector2(88, 20)
+
+[sub_resource type="Animation" id="Animation_5vjlm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1370, 360)]
+}
+
+[sub_resource type="Animation" id="Animation_1bssr"]
+resource_name = "platform_move"
+length = 4.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1170, 360), Vector2(1570, 360), Vector2(1170, 360)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_aksfc"]
+_data = {
+&"RESET": SubResource("Animation_5vjlm"),
+&"platform_move": SubResource("Animation_1bssr")
+}
+
+[node name="Level_01" type="Node2D" unique_id=250055998]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=877305012]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1328324095]
+visible = false
+position = Vector2(3913, -214)
+texture = ExtResource("1_5vjlm")
+
+[node name="LevelFinishDoor" parent="." unique_id=1298159857 instance=ExtResource("1_oqkjg")]
+z_index = 1
+position = Vector2(2741, 398)
+next_scene = ExtResource("2_0ac5u")
+ending_video = ExtResource("11_aksfc")
+
+[node name="Player" parent="." unique_id=382966345 instance=ExtResource("2_pay8t")]
+z_index = 1
+position = Vector2(150, 318)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=196397238]
+position = Vector2(16, 36)
+limit_left = 0
+limit_bottom = 705
+limit_smoothed = true
+position_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_left_margin = 0.4
+drag_top_margin = 0.4
+drag_right_margin = 0.4
+drag_bottom_margin = 0.4
+editor_draw_limits = true
+editor_draw_drag_margin = true
+
+[node name="Coins" type="Node2D" parent="." unique_id=256775902]
+
+[node name="Coin" parent="Coins" unique_id=881854544 instance=ExtResource("3_rrh80")]
+position = Vector2(576, 406)
+
+[node name="Coin2" parent="Coins" unique_id=60982645 instance=ExtResource("3_rrh80")]
+position = Vector2(712, 353)
+
+[node name="Coin3" parent="Coins" unique_id=719432125 instance=ExtResource("3_rrh80")]
+position = Vector2(844, 408)
+
+[node name="Coin4" parent="Coins" unique_id=189266970 instance=ExtResource("3_rrh80")]
+position = Vector2(1274, 304)
+
+[node name="Coin5" parent="Coins" unique_id=1836707411 instance=ExtResource("3_rrh80")]
+position = Vector2(1466, 304)
+
+[node name="Coin6" parent="Coins" unique_id=347650849 instance=ExtResource("3_rrh80")]
+position = Vector2(2082, 416)
+
+[node name="Level" type="Node2D" parent="." unique_id=1790261152]
+
+[node name="Ground" type="TileMapLayer" parent="Level" unique_id=392685192]
+use_parent_material = true
+tile_map_data = PackedByteArray("AAANAAcAAAABAAIAAAANAAgAAAAAAAIAAAANAAkAAAAAAAIAAAANAAoAAAAAAAIAAAAOAAcAAAABAAIAAAAOAAgAAAAAAAIAAAAOAAkAAAAAAAIAAAAOAAoAAAAAAAIAAAAPAAcAAAABAAIAAAAPAAgAAAAAAAIAAAAPAAkAAAAAAAIAAAAPAAoAAAAAAAIAAAAQAAgAAAAAAAIAAAAQAAkAAAAAAAIAAAAQAAoAAAAAAAIAAAARAAkAAAAAAAIAAAARAAoAAAAAAAIAAAAIAAcAAAABAAIAAAAJAAcAAAABAAIAAAAMAAcAAAABAAIAAAARAAcAAAABAAIAAAAQAAcAAAABAAIAAAARAAgAAAAAAAIAAAAZAAcAAAABAAIAAAAZAAgAAAAAAAIAAAAZAAkAAAAAAAIAAAAXAAoAAAAAAAIAAAAYAAoAAAAAAAIAAAAZAAoAAAAAAAIAAAASAAoAAAAAAAIAAAATAAoAAAAAAAIAAAAUAAoAAAAAAAIAAAAVAAoAAAAAAAIAAAAWAAoAAAAAAAIAAAAcAAoAAAABAAIAAAAdAAoAAAABAAIAAAAeAAoAAAABAAIAAAAfAAoAAAABAAIAAAAgAAoAAAABAAIAAAAhAAoAAAABAAIAAAD//wAAAAAAAAIAAAD//woAAAAAAAIAAAD//wEAAAAAAAIAAAD//wIAAAAAAAIAAAD//wMAAAAAAAIAAAD//wQAAAAAAAIAAAD//wUAAAAAAAIAAAD//wYAAAAAAAIAAAD//wcAAAAAAAIAAAD//wgAAAAAAAIAAAD//wkAAAAAAAIAAAAEAAgAAAAAAAIAAAAEAAoAAAAAAAIAAAADAAoAAAAAAAIAAAADAAkAAAAAAAIAAAADAAgAAAAAAAIAAAAEAAkAAAAAAAIAAAACAAgAAAAAAAIAAAABAAgAAAAAAAIAAAAAAAgAAAAAAAIAAAAAAAkAAAAAAAIAAAABAAkAAAAAAAIAAAACAAkAAAAAAAIAAAACAAoAAAAAAAIAAAABAAoAAAAAAAIAAAAAAAoAAAAAAAIAAAAAAAcAAAABAAIAAAABAAcAAAABAAIAAAACAAcAAAABAAIAAAADAAcAAAABAAIAAAAEAAcAAAABAAIAAAAFAAcAAAABAAIAAAAFAAoAAAAAAAIAAAAGAAoAAAAAAAIAAAAHAAoAAAAAAAIAAAAIAAoAAAAAAAIAAAAJAAoAAAAAAAIAAAAKAAoAAAAAAAIAAAALAAoAAAAAAAIAAAAMAAoAAAAAAAIAAAAmAAcAAAABAAIAAAAmAAgAAAAAAAIAAAAmAAkAAAAAAAIAAAAmAAoAAAAAAAIAAAAiAAoAAAABAAIAAAAaAAoAAAAAAAIAAAAaAAkAAAAAAAIAAAAaAAgAAAAAAAIAAAAaAAcAAAABAAIAAAAbAAcAAAABAAIAAAAbAAoAAAABAAIAAAAfAAcAAAAAAAAAAAAgAAcAAAABAAAAAAAhAAcAAAACAAAAAAAnAAoAAAAAAAIAAAAnAAkAAAAAAAIAAAAnAAgAAAAAAAIAAAAnAAcAAAABAAIAAAAoAAoAAAAAAAIAAAAoAAkAAAAAAAIAAAAoAAgAAAAAAAIAAAAoAAcAAAABAAIAAAApAAoAAAAAAAIAAAAqAAoAAAAAAAIAAAArAAoAAAAAAAIAAAAsAAoAAAAAAAIAAAAuAAoAAAAAAAIAAAAtAAoAAAAAAAIAAAAuAAkAAAAAAAIAAAAuAAgAAAAAAAIAAAAuAAcAAAAAAAIAAAAuAAYAAAAAAAIAAAAuAAUAAAAAAAIAAAAuAAQAAAAAAAIAAAAuAAAAAAAAAAIAAAAuAAEAAAAAAAIAAAAuAAIAAAAAAAIAAAAuAAMAAAAAAAIAAAApAAcAAAABAAIAAAAqAAcAAAABAAIAAAArAAcAAAABAAIAAAAsAAcAAAABAAIAAAAtAAcAAAABAAIAAAAqAAgAAAAAAAIAAAApAAgAAAAAAAIAAAArAAgAAAAAAAIAAAAsAAgAAAAAAAIAAAAtAAgAAAAAAAIAAAAtAAkAAAAAAAIAAAAsAAkAAAAAAAIAAAArAAkAAAAAAAIAAAAqAAkAAAAAAAIAAAApAAkAAAAAAAIAAAAjAAoAAAABAAIAAAAkAAoAAAABAAIAAAAlAAoAAAABAAIAAAAlAAcAAAABAAIAAAAlAAkAAAAIAAMAAAAbAAkAAAAGAAQAAAA=")
+tile_set = SubResource("TileSet_ywwrl")
+
+[node name="Traps" type="TileMapLayer" parent="Level" unique_id=308352179 groups=["Traps"]]
+use_parent_material = true
+tile_map_data = PackedByteArray("AAAFAAkAAAAHAAQAAAAGAAkAAAAIAAQAAAAHAAkAAAAHAAQAAAAIAAkAAAAIAAQAAAAJAAkAAAAHAAQAAAAKAAkAAAAIAAQAAAALAAkAAAAHAAQAAAAMAAkAAAAIAAQAAAASAAkAAAAFAAIAAAATAAkAAAAFAAIAAAAUAAkAAAAFAAIAAAAVAAkAAAAFAAIAAAAWAAkAAAAFAAIAAAAXAAkAAAAFAAIAAAAYAAkAAAAFAAIAAAA=")
+tile_set = SubResource("TileSet_2fcbi")
+
+[node name="SpawnPoint" type="Marker2D" parent="Level" unique_id=1591847469]
+unique_name_in_owner = true
+position = Vector2(174, 383)
+
+[node name="TutorialText" type="Node2D" parent="." unique_id=1678826069]
+
+[node name="Movement" type="Label" parent="TutorialText" unique_id=1324955069]
+offset_left = 264.0
+offset_top = 158.0
+offset_right = 613.0
+offset_bottom = 324.0
+theme_override_colors/font_color = Color(0.21176471, 0.35686275, 0.27058825, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("8_5pmb1")
+theme_override_font_sizes/font_size = 32
+text = "← → Move
+SPACE Jump
+
+SPACE × 2 Double Jump"
+
+[node name="Label2" type="Label" parent="TutorialText" unique_id=2101655328]
+offset_left = 837.0
+offset_top = 165.0
+offset_right = 1150.0
+offset_bottom = 258.0
+theme_override_colors/font_color = Color(0.21176471, 0.35686275, 0.27058825, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("8_5pmb1")
+theme_override_font_sizes/font_size = 32
+text = "MOVING PLATFORM
+"
+
+[node name="Label" type="Label" parent="TutorialText" unique_id=807905079]
+offset_left = 736.0
+offset_top = 216.0
+offset_right = 1169.0
+offset_bottom = 239.0
+theme_override_colors/font_color = Color(0.21176471, 0.35686275, 0.27058825, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("9_xpj05")
+theme_override_font_sizes/font_size = 32
+text = "Use the moving platform to cross!"
+
+[node name="UserInterface" type="CanvasLayer" parent="." unique_id=1062757528]
+
+[node name="GameUI" type="Control" parent="UserInterface" unique_id=1889427194]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("6_66mfc")
+
+[node name="Score" type="Control" parent="UserInterface/GameUI" unique_id=1852598412]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScoreTexture" type="TextureRect" parent="UserInterface/GameUI/Score" unique_id=514864551]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -608.0
+offset_top = -104.0
+offset_right = 288.0
+offset_bottom = 344.0
+texture = ExtResource("8_gw1is")
+stretch_mode = 4
+
+[node name="ScoreLabel" type="Label" parent="UserInterface/GameUI/Score" unique_id=164155028]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 104.0
+offset_top = 42.0
+offset_right = 148.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0.21176471, 0.35686275, 0.27058825, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("9_xpj05")
+theme_override_font_sizes/font_size = 32
+text = "x 3"
+
+[node name="Arkaplan" type="Sprite2D" parent="." unique_id=850685319]
+z_index = -10
+position = Vector2(1507.6249, 278.16666)
+scale = Vector2(1.3872005, 1.3872006)
+texture = ExtResource("9_3cagf")
+
+[node name="MovingPlatform" type="AnimatableBody2D" parent="." unique_id=605581075]
+position = Vector2(1370, 360)
+script = ExtResource("11_1bssr")
+
+[node name="Sprite2D" type="Sprite2D" parent="MovingPlatform" unique_id=821893202]
+texture = ExtResource("5_wqbaa")
+region_enabled = true
+region_rect = Rect2(15.641983, 262.55798, 87.53193, 57)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MovingPlatform" unique_id=1068596253]
+position = Vector2(0, -18)
+shape = SubResource("RectangleShape2D_keugt")
+one_way_collision = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="MovingPlatform" unique_id=551987658]
+libraries/ = SubResource("AnimationLibrary_aksfc")

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://d1nim6c73waf8"]
+
+[ext_resource type="Script" uid="uid://1ie5ripqjqe1" path="res://Intro/intro.gd" id="1_lpbk0"]
+[ext_resource type="Texture2D" uid="uid://dbxcl7621qd4n" path="res://Intro/kare1.png" id="2_im4wa"]
+[ext_resource type="Texture2D" uid="uid://dsxfuh5x1davg" path="res://Intro/kare2.png" id="3_30ch4"]
+[ext_resource type="Texture2D" uid="uid://wyeu70m31ox1" path="res://Intro/kare3.png" id="4_fauoe"]
+[ext_resource type="Texture2D" uid="uid://n3mxl12c5k6q" path="res://Intro/kare4.png" id="5_3tpq4"]
+[ext_resource type="Texture2D" uid="uid://cca82i40m4v8" path="res://Intro/kare5.png" id="6_8elrm"]
+[ext_resource type="Texture2D" uid="uid://db1ejedsknahu" path="res://Intro/kare6.png" id="7_fvhms"]
+
+[node name="Intro" type="Control" unique_id=596122951]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lpbk0")
+kareler = Array[Texture2D]([ExtResource("2_im4wa"), ExtResource("3_30ch4"), ExtResource("4_fauoe"), ExtResource("5_3tpq4"), ExtResource("6_8elrm"), ExtResource("7_fvhms")])
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=632012922]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Kare" type="TextureRect" parent="." unique_id=1686112701]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
